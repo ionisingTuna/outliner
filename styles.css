@@ -151,3 +151,8 @@ kbd {
   pointer-events: none;
 }
 .toast.show { opacity: 0.95; }
+
+.version { color: var(--muted); font-weight: 400; font-size: 12px; }
+.search-count { color: var(--muted); font-size: 12.5px; white-space: nowrap; }
+#zoom-title { max-width: 760px; margin: 18px auto 0; padding: 0 24px; font-size: 26px; outline: none; }
+#zoom-title:focus { background: #f4f6fb; border-radius: 4px; }
