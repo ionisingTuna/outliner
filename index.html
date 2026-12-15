@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>outliner</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="brand">outliner</div>
+  <div class="toolbar">
+    <input id="search" type="search" placeholder="Search…" autocomplete="off">
+    <button id="export-btn" title="Download a JSON backup of everything">Export</button>
+    <button id="import-btn" title="Replace everything with a JSON backup">Import</button>
+    <input id="import-file" type="file" accept="application/json,.json" hidden>
+  </div>
+</header>
+<nav id="breadcrumbs" aria-label="Location"></nav>
+<main id="app"></main>
+<footer>
+  <span id="storage-note">Stored locally in this browser. Nothing leaves your device. Export regularly for backups.</span>
+  <details>
+    <summary>Keyboard</summary>
+    <ul class="keys">
+      <li><kbd>Enter</kbd> new item</li>
+      <li><kbd>Tab</kbd> / <kbd>Shift+Tab</kbd> indent / outdent</li>
+      <li><kbd>Ctrl+Enter</kbd> mark complete</li>
+      <li><kbd>Ctrl+.</kbd> collapse / expand</li>
+      <li><kbd>Ctrl+Shift+Backspace</kbd> delete item</li>
+      <li>Click a bullet to zoom in</li>
+    </ul>
+  </details>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
