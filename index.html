@@ -8,15 +8,20 @@
 </head>
 <body>
 <header>
-  <div class="brand">outliner</div>
+  <div class="brand">outliner <span id="version" class="version"></span></div>
   <div class="toolbar">
-    <input id="search" type="search" placeholder="Search…" autocomplete="off">
+    <input id="search" type="search" placeholder="Search whole outline" autocomplete="off" aria-label="Search whole outline">
+    <span id="search-count" class="search-count" aria-live="polite"></span>
+    <button id="undo-btn" title="Undo (Ctrl+Z)">Undo</button>
+    <button id="redo-btn" title="Redo (Ctrl+Y)">Redo</button>
+    <button id="restore-btn" title="Restore latest local snapshot">Restore snapshot</button>
     <button id="export-btn" title="Download a JSON backup of everything">Export</button>
     <button id="import-btn" title="Replace everything with a JSON backup">Import</button>
     <input id="import-file" type="file" accept="application/json,.json" hidden>
   </div>
 </header>
 <nav id="breadcrumbs" aria-label="Location"></nav>
+<h1 id="zoom-title" contenteditable="true" hidden aria-label="Zoomed item title"></h1>
 <main id="app"></main>
 <footer>
   <span id="storage-note">Stored locally in this browser, unencrypted. Nothing leaves your device. Export regularly for backups (plain JSON files).</span>
@@ -28,6 +33,9 @@
       <li><kbd>Ctrl+Enter</kbd> mark complete</li>
       <li><kbd>Ctrl+.</kbd> collapse / expand</li>
       <li><kbd>Ctrl+Shift+Backspace</kbd> delete item</li>
+      <li><kbd>Alt+Arrow</kbd> move item, <kbd>Ctrl+D</kbd> duplicate</li>
+      <li><kbd>Ctrl+Z</kbd> / <kbd>Ctrl+Y</kbd> undo / redo</li>
+      <li><kbd>Esc</kbd> zoom out</li>
       <li>Click a bullet to zoom in</li>
     </ul>
   </details>
