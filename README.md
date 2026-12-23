@@ -1,5 +1,7 @@
 # outliner
 
+> Promo video: [Watch the 8 second promo](promo/promo.mp4)
+
 A Workflowy-inspired outliner. One endless, nestable bullet list, stored entirely in your browser. No account, no server, no tracking.
 
 ## Run it
