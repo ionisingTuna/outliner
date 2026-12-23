@@ -2,6 +2,12 @@
 
 A Workflowy-inspired outliner. One endless, nestable bullet list, stored entirely in your browser. No account, no server, no tracking.
 
+## Screenshots
+
+![Nested garden project checklist with two completed items in outliner](./sample-outline.png)
+
+A sample outline with nested and completed items.
+
 ## Run it
 
 Download the whole folder (Code → Download ZIP on GitHub, or `git clone`), then open `index.html` directly in your browser. No server, build step or install needed.
