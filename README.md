@@ -49,3 +49,22 @@ Everything is saved automatically to your browser's `localStorage` on the device
 - Local snapshots (last 5) are kept before import, delete and restore. Use **Restore snapshot** to roll back.
 - Open tabs stay in sync. If two tabs save at once, a toast explains and Ctrl+Z restores your version.
 - Corrupt saved data is preserved under a recovery key instead of being overwritten.
+
+## Architecture
+
+```mermaid
+flowchart TD
+    A["index.html: editable bullet list"] --> B["app.js: edit and navigate the nested tree"]
+    B <-->|"Tree and snapshots"| C["Browser localStorage"]
+    B <-->|"Move data between browsers"| D["JSON import and export"]
+    B --> E["Restore and render the active list"]
+```
+
+## Local setup
+
+```mermaid
+flowchart TD
+    A["Download or clone the full folder"] --> B["Open index.html in a browser"]
+    A --> C["Optional: serve on localhost with Python"]
+    A --> D["Node.js: node tests/run.js"]
+```
