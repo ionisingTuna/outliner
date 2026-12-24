@@ -2,7 +2,31 @@
 
 A Workflowy-inspired outliner. One endless, nestable bullet list, stored entirely in your browser. No account, no server, no tracking.
 
+## See it in action
+
+This 67-second tour shows how to turn a simple list into a weekend plan, focus on one branch, and find a detail again. The video includes captions and uses sample data.
+
+https://github.com/user-attachments/assets/3d905d84-2071-4807-a9ce-0745cd639432
+
+[Watch or download the promo video (MP4)](docs/outliner-promo.mp4)
+
+### Screenshots
+
+**Build a nested outline.** Keep the big picture and the details in one list.
+
+![A weekend trip outline with nested travel, itinerary and packing lists](docs/outliner-outline.png)
+
+**Zoom in.** Work on one branch without losing your place.
+
+![The Saturday branch on its own, with breadcrumbs back to the full trip](docs/outliner-zoom.png)
+
+**Search the whole outline.** Find a match inside a collapsed branch.
+
+![Search for rain jacket, with the matching text highlighted and its parent bullets visible](docs/outliner-search.png)
+
 ## Run it
+
+[Open Outliner in your browser](https://outliner.bman3210.workers.dev/) or run it from a local copy:
 
 Download the whole folder (Code → Download ZIP on GitHub, or `git clone`), then open `index.html` directly in your browser. No server, build step or install needed.
 
