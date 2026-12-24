@@ -26,6 +26,8 @@ https://github.com/user-attachments/assets/3d905d84-2071-4807-a9ce-0745cd639432
 
 ## Run it
 
+[Open Outliner in your browser](https://outliner.bman3210.workers.dev/) or run it from a local copy:
+
 Download the whole folder (Code → Download ZIP on GitHub, or `git clone`), then open `index.html` directly in your browser. No server, build step or install needed.
 
 Optional: if you prefer serving it, bind to localhost only so it is not shared on your network:
